@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 0.6.0 — 2026-12-19
+
+- Add Python 3.14 support. The full test suite passes on CPython 3.14 and the
+  production schema-2 database sync was verified end-to-end on Python 3.14.
+  Python >= 3.12 remains the minimum requirement.
 - Remove the offline `rebuild-3d` command, automatic schema-1/2 upgrades and separate
   3D processing checkpoints. Keep this early alpha focused on fresh imports and
   incremental sync, which generates 2D/3D geometry under one activity checkpoint.
